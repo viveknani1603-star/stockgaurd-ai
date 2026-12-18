@@ -1,0 +1,25 @@
+sku,name,category,price,status
+P001,Toor Dal 1 kg,Staples,165,active
+P002,Basmati Rice 5 kg,Staples,640,active
+P003,Whole Wheat Atta 5 kg,Staples,285,active
+P004,Sunflower Oil 1 L,Staples,145,active
+P005,Sugar 1 kg,Staples,52,active
+P006,Full Cream Milk 1 L,Dairy,68,active
+P007,Curd 400 g,Dairy,40,active
+P008,Salted Butter 100 g,Dairy,58,active
+P009,Masala Chips 90 g,Snacks,30,active
+P010,Marie Biscuits 250 g,Snacks,35,active
+P011,Cola 2 L,Beverages,95,active
+P012,Mango Juice 1 L,Beverages,110,active
+P013,Filter Coffee 200 g,Beverages,260,active
+P014,Green Tea 25 bags,Beverages,180,active
+P015,Dish Wash Liquid 500 ml,Household,120,active
+P016,Laundry Detergent 2 kg,Household,390,active
+P017,Bath Soap 4-pack,Personal Care,190,active
+P018,Shampoo 340 ml,Personal Care,280,active
+P019,Diya Set 12 pcs,Festival,150,active
+P020,Festival Sweet Box 500 g,Festival,450,active
+P021,Saffron Premium 1 g,Premium,420,active
+P022,Almond Butter 340 g,Premium,520,active
+P023,Classic Cream Biscuits 300 g,Snacks,45,delisted
+P024,Instant Noodles 4-pack,Snacks,60,active

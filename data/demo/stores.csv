@@ -1,0 +1,9 @@
+store_id,name,city,size_factor
+S01,Banjara Hills,Hyderabad,1.3
+S02,Gachibowli,Hyderabad,1.2
+S03,Kukatpally,Hyderabad,1.1
+S04,Secunderabad,Hyderabad,1.0
+S05,Madhapur,Hyderabad,1.0
+S06,Dilsukhnagar,Hyderabad,0.9
+S07,Uppal,Hyderabad,0.9
+S08,Begumpet,Hyderabad,0.8

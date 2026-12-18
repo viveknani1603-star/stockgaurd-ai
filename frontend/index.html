@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StockGuard AI</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<aside class="side">
+  <div class="brand"><span class="mark" aria-hidden="true"></span><span>StockGuard AI</span></div>
+  <nav aria-label="Main">
+    <a href="#/dashboard" data-nav="dashboard">Dashboard</a>
+    <a href="#/inspect" data-nav="inspect">Inspection Centre</a>
+    <a href="#/inspections" data-nav="inspections">Inspections</a>
+    <a href="#/stores" data-nav="stores">Store Intelligence</a>
+    <a href="#/datamanage" data-nav="datamanage">Data Management</a>
+    <a href="#/scenarios" data-nav="scenarios">Retail Scenarios</a>
+    <a href="#/impact" data-nav="impact">Business Impact</a>
+    <a href="#/data" data-nav="data">Data and Model</a>
+  </nav>
+</aside>
+<div class="main">
+  <header class="top"><span id="who" class="muted"></span><button class="sm" id="signout" hidden>Sign out</button><span id="src" class="src"></span><span id="asof" class="muted"></span></header>
+  <main id="view" tabindex="-1"></main>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="vendor/chart.umd.js"></script>
+<script src="vendor/supabase.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
